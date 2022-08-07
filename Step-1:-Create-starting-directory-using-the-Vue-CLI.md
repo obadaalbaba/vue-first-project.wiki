@@ -14,7 +14,7 @@ vue create your-project-name
 3. Select "Manually select features" and add any needed features
 4. The new directory will be created
 
-#Start a development server
+# Start a development server
 1. Navigate inside the project directory:
 ```
 cd your-project-name
