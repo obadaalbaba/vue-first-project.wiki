@@ -23,3 +23,7 @@ cd your-project-name
 ```
 npm run serve
 ```
+# Some useful VS-Code extensions
+1. Vetur (this should be enough to start)
+2. Volar
+3. VueDX
