@@ -1,0 +1,1 @@
+1. Create project: [Basic-Setup-(step 1)](https://github.com/obadaalbaba/vue-first-project/wiki/Basic-Setup-(step-1))
