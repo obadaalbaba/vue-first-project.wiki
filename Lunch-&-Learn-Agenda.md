@@ -1,5 +1,6 @@
 1. Create project: [Basic-Setup-(step 1)](https://github.com/obadaalbaba/vue-first-project/wiki/Basic-Setup-(step-1))
 2. Analyze the project. 
+
 * index.htm , 
 * all the html for the app goes to App.js. 
 * The id on the div distinguishes the element: id="app". createApp(App).mount('#app')
