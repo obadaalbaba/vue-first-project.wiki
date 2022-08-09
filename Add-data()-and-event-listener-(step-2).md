@@ -1,3 +1,3 @@
 # Conditional Rendering
-Use the `v-if` property to control the rendering of an element
-Add the data() method with a variable that controls the `v-if`
+1. Use the `v-if` property to control the rendering of an element
+2. Add the data() method with a variable that controls the `v-if`
